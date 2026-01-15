@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{74D596CF-71A9-4CAA-AD44-2273A7C05AB8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>library_1</RootNamespace>
+    <AssemblyName>library_1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=9.5.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\MySQL\MySQL Connector NET 9.5\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="girisForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="girisForm.Designer.cs">
+      <DependentUpon>girisForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gununSozuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gununSozuForm.Designer.cs">
+      <DependentUpon>gununSozuForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="kitapForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="kitapForm.Designer.cs">
+      <DependentUpon>kitapForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="oduncIslemleriForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="oduncIslemleriForm.Designer.cs">
+      <DependentUpon>oduncIslemleriForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="raporlamaEnCokAlinanKitaplarForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="raporlamaEnCokAlinanKitaplarForm.Designer.cs">
+      <DependentUpon>raporlamaEnCokAlinanKitaplarForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="raporlamaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="raporlamaForm.Designer.cs">
+      <DependentUpon>raporlamaForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="raporlamaGecikenKitaplarForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="raporlamaGecikenKitaplarForm.Designer.cs">
+      <DependentUpon>raporlamaGecikenKitaplarForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="raporlamaKategoriKitaplarıForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="raporlamaKategoriKitaplarıForm.Designer.cs">
+      <DependentUpon>raporlamaKategoriKitaplarıForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="raporlamaUyeAktiflikForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="raporlamaUyeAktiflikForm.Designer.cs">
+      <DependentUpon>raporlamaUyeAktiflikForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tema.cs" />
+    <Compile Include="uyeYonetimiForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="uyeYonetimiForm.Designer.cs">
+      <DependentUpon>uyeYonetimiForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yazarBiyografiForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yazarBiyografiForm.Designer.cs">
+      <DependentUpon>yazarBiyografiForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="girisForm.resx">
+      <DependentUpon>girisForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gununSozuForm.resx">
+      <DependentUpon>gununSozuForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="kitapForm.resx">
+      <DependentUpon>kitapForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="oduncIslemleriForm.resx">
+      <DependentUpon>oduncIslemleriForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="raporlamaEnCokAlinanKitaplarForm.resx">
+      <DependentUpon>raporlamaEnCokAlinanKitaplarForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="raporlamaForm.resx">
+      <DependentUpon>raporlamaForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="raporlamaGecikenKitaplarForm.resx">
+      <DependentUpon>raporlamaGecikenKitaplarForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="raporlamaKategoriKitaplarıForm.resx">
+      <DependentUpon>raporlamaKategoriKitaplarıForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="raporlamaUyeAktiflikForm.resx">
+      <DependentUpon>raporlamaUyeAktiflikForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uyeYonetimiForm.resx">
+      <DependentUpon>uyeYonetimiForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yazarBiyografiForm.resx">
+      <DependentUpon>yazarBiyografiForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Library.BLL\Library.BLL.csproj">
+      <Project>{acb694fa-e074-4d0b-81b9-379eb7f8895a}</Project>
+      <Name>Library.BLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Library.ENTITY\Library.ENTITY.csproj">
+      <Project>{a9ef0637-4be0-41a2-9d48-122f75626ce9}</Project>
+      <Name>Library.ENTITY</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

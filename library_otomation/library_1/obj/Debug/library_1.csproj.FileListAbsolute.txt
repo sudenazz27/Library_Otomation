@@ -1,0 +1,105 @@
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\bin\Debug\library_1.exe.config
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\bin\Debug\library_1.exe
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\bin\Debug\library_1.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.csproj.AssemblyReference.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.Properties.Resources.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.csproj.GenerateResource.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.csproj.CoreCompileInputs.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.exe
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.exe.config
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.girisForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.kitapForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.uyeYonetimiForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.oduncIslemleriForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.raporlamaForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.raporlamaEnCokAlinanKitaplarForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.raporlamaGecikenKitaplarForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.raporlamaKategoriKitaplarıForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.yazarBiyografiForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1\library_1\obj\Debug\library_1.gununSozuForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\bin\Debug\library_1.exe.config
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\bin\Debug\library_1.exe
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\bin\Debug\library_1.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\bin\Debug\MySql.Data.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\bin\Debug\System.Memory.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\bin\Debug\MySql.Data.xml
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.csproj.AssemblyReference.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.exe.config
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.girisForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.gununSozuForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.kitapForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.oduncIslemleriForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.Properties.Resources.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.raporlamaEnCokAlinanKitaplarForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.raporlamaForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.raporlamaGecikenKitaplarForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.raporlamaKategoriKitaplarıForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.uyeYonetimiForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.yazarBiyografiForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.csproj.GenerateResource.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.csproj.CoreCompileInputs.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.csproj.Up2Date
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.exe
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_veritabani_1\library_1\obj\Debug\library_1.raporlamaUyeAktiflikForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\bin\Debug\library_1.exe.config
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\bin\Debug\library_1.exe
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\bin\Debug\library_1.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\bin\Debug\MySql.Data.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\bin\Debug\System.Memory.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\bin\Debug\MySql.Data.xml
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.csproj.AssemblyReference.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.exe.config
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.girisForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.gununSozuForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.kitapForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.oduncIslemleriForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.Properties.Resources.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.raporlamaEnCokAlinanKitaplarForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.raporlamaForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.raporlamaGecikenKitaplarForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.raporlamaKategoriKitaplarıForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.raporlamaUyeAktiflikForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.uyeYonetimiForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.yazarBiyografiForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.csproj.GenerateResource.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.csproj.CoreCompileInputs.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.csproj.Up2Date
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.exe
+C:\Users\suden\OneDrive\Desktop\c# projeleri\calısmıyor\library_1\obj\Debug\library_1.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\library_1.exe.config
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\library_1.exe
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\library_1.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\MySql.Data.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\System.Memory.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\MySql.Data.xml
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.csproj.AssemblyReference.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.exe.config
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.girisForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.gununSozuForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.kitapForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.oduncIslemleriForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.Properties.Resources.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.raporlamaEnCokAlinanKitaplarForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.raporlamaForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.raporlamaGecikenKitaplarForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.raporlamaKategoriKitaplarıForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.raporlamaUyeAktiflikForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.uyeYonetimiForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.yazarBiyografiForm.resources
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.csproj.GenerateResource.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.csproj.CoreCompileInputs.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.csproj.Up2Date
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.exe
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\obj\Debug\library_1.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\Library.BLL.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\Library.ENTITY.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\Library.DAL.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\Library.BLL.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\Library.ENTITY.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\Library.DAL.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\library_1\bin\Debug\Guna.UI2.dll

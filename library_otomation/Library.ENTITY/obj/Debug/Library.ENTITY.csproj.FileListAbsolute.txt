@@ -1,0 +1,6 @@
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\Library.ENTITY\bin\Debug\Library.ENTITY.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\Library.ENTITY\bin\Debug\Library.ENTITY.pdb
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\Library.ENTITY\obj\Debug\Library.ENTITY.csproj.AssemblyReference.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\Library.ENTITY\obj\Debug\Library.ENTITY.csproj.CoreCompileInputs.cache
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\Library.ENTITY\obj\Debug\Library.ENTITY.dll
+C:\Users\suden\OneDrive\Desktop\c# projeleri\library_1 katmanlı mimari son\Library.ENTITY\obj\Debug\Library.ENTITY.pdb
